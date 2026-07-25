@@ -1,0 +1,246 @@
+layout: {zmk_keyboard: hhkb_pro2}
+layers:
+  Base:
+  - {t: ESC, h: Magic}
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '0'
+  - '-'
+  - '='
+  - \
+  - '`'
+  - TAB
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - '['
+  - ']'
+  - BSPC
+  - LCTRL
+  - {t: A, h: LCTRL}
+  - {t: S, h: LALT}
+  - {t: D, h: LGUI}
+  - {t: F, h: LSHFT}
+  - G
+  - H
+  - {t: J, h: RSHFT}
+  - {t: K, h: RGUI}
+  - {t: L, h: LALT}
+  - {t: ;, h: RCTRL}
+  - ''''
+  - RET
+  - LSHFT
+  - Z
+  - X
+  - C
+  - V
+  - B
+  - N
+  - M
+  - ','
+  - .
+  - /
+  - RSHFT
+  - Nav
+  - LALT
+  - LGUI
+  - {t: SPACE, h: Symbol}
+  - RGUI
+  - RALT
+  Symbol:
+  - ''
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
+  - F6
+  - F7
+  - F8
+  - F9
+  - F10
+  - F11
+  - F12
+  - INS
+  - DEL
+  - CAPS
+  - '!'
+  - '@'
+  - '#'
+  - $
+  - '%'
+  - ^
+  - '&'
+  - '*'
+  - (
+  - )
+  - '{'
+  - '}'
+  - {t: ▽, type: trans}
+  - ''
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '0'
+  - '`'
+  - {t: ▽, type: trans}
+  - ''
+  - ''
+  - '-'
+  - +
+  - _
+  - '='
+  - '['
+  - ']'
+  - '{'
+  - '}'
+  - '|'
+  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  Nav:
+  - POWER
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
+  - F6
+  - F7
+  - F8
+  - F9
+  - F10
+  - Copy Area Screenshot
+  - Copy Screenshot
+  - INS
+  - DEL
+  - ''
+  - Prev Tab
+  - Next Tab
+  - Browser Back
+  - Browser Fwd
+  - ''
+  - PG UP
+  - HOME
+  - UP
+  - END
+  - Search Selected
+  - UP
+  - ''
+  - BSPC
+  - {t: ▽, type: trans}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - PG DN
+  - LEFT
+  - DOWN
+  - RIGHT
+  - LEFT
+  - RIGHT
+  - ''
+  - {t: ▽, type: trans}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - Select Word Back
+  - Select Word
+  - Select Line
+  - DOWN
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  Magic:
+  - {type: held}
+  - BT 0
+  - BT 1
+  - BT 2
+  - BT 3
+  - BT 4
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - BT Clear All
+  - Bootloader
+  - BT Clear
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - Bootloader
+  - Reset
+  - USB Out
+  - BLE Out
+  - Out Toggle
+  - ''
+  - ''
+  - MUTE
+  - VOL DN
+  - VOL UP
+  - PREV
+  - PP
+  - NEXT
+  - Reset
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''

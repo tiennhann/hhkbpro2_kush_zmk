@@ -1,0 +1,25 @@
+name: Draw keymap
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "config/*.keymap"
+      - "config/**/*-layout*.dtsi"
+      - "keymap_drawer.config.yaml"
+      - ".github/workflows/draw-keymap.yml"
+
+jobs:
+  draw:
+    uses: caksoylar/keymap-drawer/.github/workflows/draw-zmk.yml@main
+    permissions:
+      contents: write
+    with:
+      keymap_patterns: "config/hhkb_pro2.keymap"
+      config_path: "keymap_drawer.config.yaml"
+      # No extra west modules needed for this keymap's includes
+      west_config_path: ""
+      output_folder: "keymap-drawer"
+      # Physical layout auto-discovered from
+      # config/boards/shields/hhkb_pro2/hhkb_pro2-layouts.dtsi
+      fail_on_error: true

@@ -58,9 +58,9 @@ layers:
   - Nav
   - LALT
   - LGUI
-  - {t: SPACE, h: Symbol}
+  - SPACE
   - RGUI
-  - RALT
+  - {t: RALT, h: Symbol}
   Symbol:
   - ''
   - F1
@@ -119,9 +119,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {type: held}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   Nav:
   - POWER
   - BRI DN

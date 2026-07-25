@@ -15,7 +15,7 @@ Diagrams regenerate automatically via the **Draw keymap** workflow when you chan
 | Layer | How to reach | What it does |
 |-------|--------------|--------------|
 | **Base** | default | HHKB layout + positional home-row mods on `ASDF` / `JKL;` |
-| **Symbol** | hold **Right Alt** | F-keys on number row, `!@#$…` on Q-row, numbers on home row |
+| **Symbol** | hold **Left Cmd** (LGUI) | F-keys on number row, `!@#$…` on Q-row, numbers on home row |
 | **Nav** | hold **Fn** | HHKB arrow diamond + vim `hjkl` + macOS tab/browser/select helpers |
 | **Magic** | hold **Esc** | BT profiles 0–4, USB/BLE toggle, bootloader / reset |
 

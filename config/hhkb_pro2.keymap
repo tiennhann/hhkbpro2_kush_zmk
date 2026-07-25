@@ -1,7 +1,7 @@
 /*
  * KUSH HHKB Pro 2 keymap — same layer philosophy as Cornix / Go60:
  *   Base   + positional home-row mods
- *   Symbol hold Right Alt (Space stays a normal key for gaming)
+ *   Symbol hold Left Cmd / LGUI (Space stays a normal key for gaming)
  *   Nav    hold Fn (classic HHKB diamond + macOS helpers)
  *   Magic  hold Esc (BT / output / flash)
  *
@@ -43,10 +43,10 @@
             bindings = <&mo>, <&kp>;
         };
 
-        // Hold Right Alt → Symbol, tap → Right Alt.
+        // Hold Left Cmd (LGUI) → Symbol, tap → LGUI.
         // Space stays a plain key so games that hold Space (e.g. LoL camera
         // lock) keep working.
-        ralt_sym: ralt_symbol {
+        lgui_sym: lgui_symbol {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "tap-preferred";
@@ -272,7 +272,7 @@
         compatible = "zmk,keymap";
 
         // HHKB base + home-row mods on ASDF / JKL;
-        // Hold Right Alt → Symbol, Fn → Nav, hold Esc → Magic
+        // Hold Left Cmd → Symbol, Fn → Nav, hold Esc → Magic
         layer_Base {
             display-name = "Base";
             bindings = <
@@ -280,11 +280,11 @@
 &kp TAB  &kp Q  &kp W  &kp E  &kp R  &kp T  &kp Y  &kp U  &kp I  &kp O  &kp P  &kp LBKT  &kp RBKT  &kp BSPC
 &kp LCTRL  &hml_pinky LCTRL A  &hml_ring LALT S  &hml_middle LGUI D  &hml_index LSHFT F  &kp G  &kp H  &hmr_index RSHFT J  &hmr_middle RGUI K  &hmr_ring LALT L  &hmr_pinky RCTRL SEMI  &kp SQT  &kp RET
 &kp LSHFT  &kp Z  &kp X  &kp C  &kp V  &kp B  &kp N  &kp M  &kp COMMA  &kp DOT  &kp FSLH  &kp RSHFT  &mo LAYER_Nav
-&kp LALT  &kp LGUI                 &kp SPACE                   &kp RGUI  &ralt_sym LAYER_Symbol RALT
+&kp LALT  &lgui_sym LAYER_Symbol LGUI                 &kp SPACE                   &kp RGUI  &kp RALT
             >;
         };
 
-        // Hold Right Alt. Number row → F-keys; home row → shifted number symbols
+        // Hold Left Cmd. Number row → F-keys; home row → shifted number symbols
         // (handy with HRM, since Shift lives on F); bottom → brackets / ops.
         layer_Symbol {
             display-name = "Symbol";

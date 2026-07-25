@@ -57,10 +57,10 @@ layers:
   - RSHFT
   - Nav
   - LALT
-  - LGUI
+  - {t: LGUI, h: Symbol}
   - SPACE
   - RGUI
-  - {t: RALT, h: Symbol}
+  - RALT
   Symbol:
   - ''
   - F1
@@ -118,10 +118,10 @@ layers:
   - ''
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   Nav:
   - POWER
   - BRI DN

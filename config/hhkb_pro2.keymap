@@ -296,17 +296,22 @@
         };
 
         // Hold Fn. Classic HHKB diamond on { } / ; plus Cornix-style macOS nav.
+        //   Fn row:  number row mirrors an Apple keyboard's F1-F12 media row
+        //            (brightness, Mission Control, Spotlight, transport, volume).
+        //            Real F1-F12 keycodes live on the Symbol layer instead.
+        //            Dictation (F5) and Do Not Disturb (F6) have no HID
+        //            equivalent, so those two slots use Globe / App Expose.
         //   Tabs:    q=prev   w=next
         //   Browser: e=back   r=forward
         //   Arrows:  [ =up  ; =left  ' =right  / =down   (HHKB diamond)
         //            also vim-ish i/j/k/l
         //   Select:  m=word back  ,=word fwd  .=whole line
         //   Search:  p=search selected
-        //   Screens: -=area  ==full (macOS copy-screenshot)
+        //   Screens: \=area  `=full (macOS copy-screenshot)
         layer_Nav {
             display-name = "Nav";
             bindings = <
-&kp C_POWER  &kp F1  &kp F2  &kp F3  &kp F4  &kp F5  &kp F6  &kp F7  &kp F8  &kp F9  &kp F10  &kp LC(LG(LS(N4)))  &kp LC(LG(LS(N3)))  &kp INS  &kp DEL
+&kp C_POWER  &kp C_BRI_DN  &kp C_BRI_UP  &kp LC(UP)  &kp LG(SPACE)  &kp GLOBE  &kp LC(DOWN)  &kp C_PREV  &kp C_PP  &kp C_NEXT  &kp C_MUTE  &kp C_VOL_DN  &kp C_VOL_UP  &kp LC(LG(LS(N4)))  &kp LC(LG(LS(N3)))
 &none  &kp LC(LS(TAB))  &kp LC(TAB)  &kp LG(LBKT)  &kp LG(RBKT)  &none  &kp PG_UP  &kp HOME  &kp UP  &kp END  &search_selected  &kp UP  &none  &kp BSPC
 &trans  &none  &none  &none  &none  &none  &kp PG_DN  &kp LEFT  &kp DOWN  &kp RIGHT  &kp LEFT  &kp RIGHT  &none
 &trans  &none  &none  &none  &none  &none  &none  &select_word_back  &select_word  &select_line  &kp DOWN  &trans  &trans

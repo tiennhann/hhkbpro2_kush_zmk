@@ -36,6 +36,11 @@ parse_config:
     "&out OUT_TOG": Out Toggle
     "&bootloader": Bootloader
     "&sys_reset": Reset
+    # --- Navigation layer: macOS function row ---
+    "&kp LC(UP)": Mission Control
+    "&kp LG(SPACE)": Spotlight
+    "&kp GLOBE": Globe
+    "&kp LC(DOWN)": App Expose
     # --- Navigation layer (macOS) ---
     "&kp LC(LS(TAB))": Prev Tab
     "&kp LC(TAB)": Next Tab

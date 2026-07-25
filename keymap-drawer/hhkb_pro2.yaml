@@ -124,20 +124,20 @@ layers:
   - {t: ▽, type: trans}
   Nav:
   - POWER
-  - F1
-  - F2
-  - F3
-  - F4
-  - F5
-  - F6
-  - F7
-  - F8
-  - F9
-  - F10
+  - BRI DN
+  - BRI UP
+  - Mission Control
+  - Spotlight
+  - Globe
+  - App Expose
+  - PREV
+  - PP
+  - NEXT
+  - MUTE
+  - VOL DN
+  - VOL UP
   - Copy Area Screenshot
   - Copy Screenshot
-  - INS
-  - DEL
   - ''
   - Prev Tab
   - Next Tab
